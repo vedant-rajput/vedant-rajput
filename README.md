@@ -1,7 +1,7 @@
 # About Me:
 I’m Vedant, working as an AI Engineer @Proton Ventures B.V., and currently pursuing Master's in Data Science and Analytics at EPITA in Paris, driven by a goal to apply analytical skills to real-world engineering projects. With a strong foundation in Computer Science and Engineering, I bridging the gap between complex algorithmic theory and practical, data-driven solutions.
 
-I’m seeking a full-time Artificial Intelligence & Machine Learning Engineer opportunity !**
+**I’m seeking a full-time Artificial Intelligence & Machine Learning Engineer opportunity !**
 
 
 ## Socials:
